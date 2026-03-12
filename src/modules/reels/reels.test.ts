@@ -38,6 +38,11 @@ describe("GET /reels/grid", () => {
                 getAll: jest.fn().mockReturnValue(mockReels),
                 create: jest.fn(),
             },
+            tagged: {
+                create: jest.fn(),
+                getAll: jest.fn(),
+                getById: jest.fn(),
+            },
         })
 
         app.register(reelsRoutes)
