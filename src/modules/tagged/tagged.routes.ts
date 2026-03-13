@@ -15,7 +15,7 @@ const taggedRoutes: FastifyPluginAsync = async (fastify: FastifyInstance) => {
         }
     )
 
-    fastify.get("/tagged", async (request, reply) => {
+    fastify.get("/tagged/grid", async (request, reply) => {
         const allTaggedPosts = await service.getAll()
 
         return reply.code(200).send(allTaggedPosts)
